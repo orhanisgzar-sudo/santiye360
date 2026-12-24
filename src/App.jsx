@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { jsPDF } from "jspdf";
 
-const API = "http://localhost:3000";
+const API = "https://santiye360-backend.onrender.com";
 
 const stil = {
   background: "#111827",
